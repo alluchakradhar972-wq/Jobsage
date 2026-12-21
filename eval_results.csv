@@ -1,0 +1,3 @@
+system,recall@5,mrr,filters_respected
+hybrid,0.805,0.95,1.0
+semantic_only,0.475,0.792,0.56

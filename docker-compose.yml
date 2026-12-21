@@ -1,0 +1,16 @@
+# SQL Server 2022 for JobSage. The admin password comes from DB_PASSWORD in your .env file.
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: jobsage-sql
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "1433:1433"
+    volumes:
+      - jobsage-data:/var/opt/mssql
+    restart: unless-stopped
+
+volumes:
+  jobsage-data:

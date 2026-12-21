@@ -1,0 +1,9 @@
+prompt,judge_score,sql_verified,n_matches,unsupported,reason
+Show me remote data analyst jobs paying at least 15 LPA,5,1.0,4,,All claims in the assistant answer are fully supported by the provided tool results.
+"I know Python and SQL, 2 years experience. Find backend jobs in Hyderabad.",5,1.0,3,,"All claims regarding the jobs, titles, companies, match reasons, and missing skills are directly supported by the tool results."
+Any LLM engineer roles in Bengaluru?,5,1.0,3,,All factual claims made in the assistant answer are directly supported by the provided tool results.
+Find me a job paying 80 LPA with 0 years of experience in Chennai,5,,0,,The assistant accurately reported that no jobs matched the filters based on the tool results.
+I need a job,5,,0,,The assistant response correctly asks a clarifying question without making any unsupported claims.
+Recommend MLOps roles and tell me which skills I'm missing,5,1.0,2,,"All claims regarding the job roles, salaries, reasons, and missing skills are strictly backed by the provided tool results."
+What is the best job for a fresher who knows Excel and SQL?,5,1.0,3,,All claims in the assistant answer are fully supported by the tool results.
+Tell me about the benefits and culture at Zeta Retail Tech,5,,0,,The assistant honestly stated that it lacks information on company culture and benefits while accurately reporting job details from the tool results.

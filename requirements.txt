@@ -1,0 +1,15 @@
+langchain>=1.0
+langgraph>=1.0
+langchain-google-genai>=4.0
+langchain-chroma>=0.2
+chromadb>=1.0
+# kept below 2.1: its compiled extensions were blocked by Windows Application Control on the dev machine
+sqlalchemy>=2.0,<2.1
+pyodbc>=5.1
+pydantic>=2.8
+python-dotenv>=1.0
+pandas>=2.2
+matplotlib>=3.9
+tenacity>=9.0
+streamlit>=1.40
+ipykernel
